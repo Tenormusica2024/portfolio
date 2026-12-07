@@ -1,16 +1,16 @@
 {
-  "collected_at": "2026-12-06T06:42:58.349067",
+  "collected_at": "2026-12-07T07:13:10.432847",
   "period": {
-    "start_date": "2026-11-06",
-    "end_date": "2026-12-06"
+    "start_date": "2026-11-07",
+    "end_date": "2026-12-07"
   },
   "summary": {
-    "total_users": 744,
-    "total_sessions": 819,
-    "total_page_views": 792,
-    "unique_countries": 23,
-    "unique_pages": 210,
-    "unique_sources": 15,
+    "total_users": 749,
+    "total_sessions": 826,
+    "total_page_views": 804,
+    "unique_countries": 22,
+    "unique_pages": 212,
+    "unique_sources": 14,
     "avg_page_views_per_session": 0.97
   },
   "details": [
@@ -268,21 +268,6 @@
       "sessions": 3,
       "page_views": 3,
       "avg_session_duration": 0.0
-    },
-    {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
-      "page_title": "Remotion Agent Skillsの本当の強みは「AIが動画の中身を理解できる」こと",
-      "country": "Japan",
-      "session_source": "google",
-      "page_referrer": "https://www.google.com/",
-      "landing_page": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
-      "device_category": "desktop",
-      "browser": "Chrome",
-      "active_users": 2,
-      "sessions": 2,
-      "page_views": 2,
-      "avg_session_duration": 11.1645085
     },
     {
       "date": "20261107",
@@ -735,244 +720,64 @@
       "avg_session_duration": 312.85112833333335
     },
     {
-      "date": "20261106",
+      "date": "20261206",
       "page_path": "/",
-      "page_title": "あおぞら内科クリニック | 柏駅西口 徒歩3分",
-      "country": "Germany",
-      "session_source": "(not set)",
-      "page_referrer": "",
-      "landing_page": "(not set)",
+      "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
+      "country": "Japan",
+      "session_source": "google",
+      "page_referrer": "https://ezlize.com/tokusho",
+      "landing_page": "/tokusho",
       "device_category": "desktop",
       "browser": "Chrome",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 0,
-      "avg_session_duration": 0.0
+      "active_users": 2,
+      "sessions": 2,
+      "page_views": 2,
+      "avg_session_duration": 4.185839
     },
     {
-      "date": "20261106",
-      "page_path": "/portfolio/",
-      "page_title": "Urayaha Days - AI Engineer & AI Designer",
-      "country": "United States",
-      "session_source": "note",
-      "page_referrer": "https://www.aocr.org/",
-      "landing_page": "/portfolio",
-      "device_category": "desktop",
-      "browser": "Chrome",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 0.0
-    },
-    {
-      "date": "20261106",
-      "page_path": "/tenormusica",
-      "page_title": "UrayahaDaysさんのプロフィール | Zenn",
+      "date": "20261206",
+      "page_path": "/tokusho",
+      "page_title": "特定商取引法に基づく表記 | Ezlize / 幸田 晃典",
       "country": "Japan",
       "session_source": "google",
       "page_referrer": "https://www.google.com/",
-      "landing_page": "/tenormusica",
+      "landing_page": "/tokusho",
       "device_category": "desktop",
       "browser": "Chrome",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 0.0
+      "active_users": 2,
+      "sessions": 2,
+      "page_views": 2,
+      "avg_session_duration": 19.554027
     },
     {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/ai-app-builder-comparison-2026",
-      "page_title": "AIフロントエンドツール5選徹底比較 Lovable/v0/Stitch/Figma MCP/Pencil.dev【2026】",
+      "date": "20261207",
+      "page_path": "/",
+      "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
       "country": "Japan",
-      "session_source": "bing",
-      "page_referrer": "https://www.bing.com/",
-      "landing_page": "/tenormusica/articles/ai-app-builder-comparison-2026",
-      "device_category": "desktop",
-      "browser": "Edge",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 43.858802
-    },
-    {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/ai-coding-5phase-solo-developer-2026",
-      "page_title": "ソロ開発者がAIで週1アプリをリリースする5フェーズコーディングループ",
-      "country": "Singapore",
-      "session_source": "(direct)",
-      "page_referrer": "",
-      "landing_page": "/tenormusica/articles/ai-coding-5phase-solo-developer-2026",
+      "session_source": "google",
+      "page_referrer": "https://ezlize.com/tokusho",
+      "landing_page": "/tokusho",
       "device_category": "desktop",
       "browser": "Chrome",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 0.0
+      "active_users": 2,
+      "sessions": 2,
+      "page_views": 2,
+      "avg_session_duration": 12.645907
     },
     {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/ai-screen-capture-tools-2025",
-      "page_title": "AIエージェントのための画面キャプチャツールを作った話",
+      "date": "20261207",
+      "page_path": "/tokusho",
+      "page_title": "特定商取引法に基づく表記 | Ezlize / 幸田 晃典",
       "country": "Japan",
       "session_source": "google",
       "page_referrer": "https://www.google.com/",
-      "landing_page": "/tenormusica/articles/ai-screen-capture-tools-2025",
+      "landing_page": "/tokusho",
       "device_category": "desktop",
       "browser": "Chrome",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 9.945579
-    },
-    {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/anthropic-ai-engineering-deep-dive-2026",
-      "page_title": "Anthropic社内調査が明かすAI時代のエンジニアリング：生産性革命の裏側にある技能喪失・雇用不安・評価法の進化",
-      "country": "(not set)",
-      "session_source": "(direct)",
-      "page_referrer": "",
-      "landing_page": "/tenormusica/articles/anthropic-ai-engineering-deep-dive-2026",
-      "device_category": "desktop",
-      "browser": "(not set)",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 0.0
-    },
-    {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
-      "page_title": "AnthropicがAI SREの限界を公式認定。「相関関係を因果関係と誤認し続ける」",
-      "country": "Japan",
-      "session_source": "google",
-      "page_referrer": "https://www.google.com/",
-      "landing_page": "(not set)",
-      "device_category": "desktop",
-      "browser": "Chrome",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 0,
-      "avg_session_duration": 0.0
-    },
-    {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
-      "page_title": "AnthropicがAI SREの限界を公式認定。「相関関係を因果関係と誤認し続ける」",
-      "country": "Japan",
-      "session_source": "google",
-      "page_referrer": "https://www.google.com/",
-      "landing_page": "/tenormusica",
-      "device_category": "desktop",
-      "browser": "Chrome",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 9.831405
-    },
-    {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
-      "page_title": "AnthropicがAI SREの限界を公式認定。「相関関係を因果関係と誤認し続ける」",
-      "country": "Japan",
-      "session_source": "login.microsoftonline.com",
-      "page_referrer": "",
-      "landing_page": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
-      "device_category": "desktop",
-      "browser": "Edge",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 0.0
-    },
-    {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
-      "page_title": "AnthropicがAI SREの限界を公式認定。「相関関係を因果関係と誤認し続ける」",
-      "country": "Japan",
-      "session_source": "login.microsoftonline.com",
-      "page_referrer": "https://login.microsoftonline.com/",
-      "landing_page": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
-      "device_category": "desktop",
-      "browser": "Edge",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 0.0
-    },
-    {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/chatgpt-memory-no-rag-2025",
-      "page_title": "ChatGPTの記憶システムはRAGを使っていなかった - 4層アーキテクチャの衝撃",
-      "country": "Japan",
-      "session_source": "google",
-      "page_referrer": "https://www.google.com/",
-      "landing_page": "/tenormusica/articles/chatgpt-memory-no-rag-2025",
-      "device_category": "mobile",
-      "browser": "Safari",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 0.0
-    },
-    {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/claude-code-headless-subscription-discovery-2025",
-      "page_title": "Claude CodeでSkillsを定期実行で自動化する方法",
-      "country": "Japan",
-      "session_source": "google",
-      "page_referrer": "https://www.google.com/",
-      "landing_page": "/tenormusica/articles/claude-code-headless-subscription-discovery-2025",
-      "device_category": "desktop",
-      "browser": "Chrome",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 40.328756
-    },
-    {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/claude-code-web-release-2025-v2",
-      "page_title": "Claude Code がウェブ・iOS版を正式リリース！CLI版との違いなど",
-      "country": "Japan",
-      "session_source": "google",
-      "page_referrer": "https://www.google.com/",
-      "landing_page": "/tenormusica/articles/claude-code-web-release-2025-v2",
-      "device_category": "mobile",
-      "browser": "Safari",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 0.0
-    },
-    {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/claude-skill-creator-evals-2026",
-      "page_title": "スキルクリエイターにeval自動生成が追加 — Agent Skillsのベンチマークとモデル更新対応が変わる",
-      "country": "Japan",
-      "session_source": "google",
-      "page_referrer": "https://www.google.com/",
-      "landing_page": "/tenormusica/articles/claude-skill-creator-evals-2026",
-      "device_category": "desktop",
-      "browser": "Chrome",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 0.0
-    },
-    {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
-      "page_title": "Remotion Agent Skillsの本当の強みは「AIが動画の中身を理解できる」こと",
-      "country": "Japan",
-      "session_source": "google",
-      "page_referrer": "https://www.google.com/",
-      "landing_page": "(not set)",
-      "device_category": "desktop",
-      "browser": "Chrome",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 0,
-      "avg_session_duration": 0.0
+      "active_users": 2,
+      "sessions": 2,
+      "page_views": 2,
+      "avg_session_duration": 6.0420555
     },
     {
       "date": "20261107",
@@ -9933,7 +9738,7 @@
       "date": "20261206",
       "page_path": "/",
       "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
-      "country": "",
+      "country": "(not set)",
       "session_source": "(direct)",
       "page_referrer": "",
       "landing_page": "/",
@@ -9980,14 +9785,44 @@
       "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
       "country": "Japan",
       "session_source": "google",
-      "page_referrer": "https://ezlize.com/tokusho",
-      "landing_page": "/tokusho",
+      "page_referrer": "https://www.google.com/",
+      "landing_page": "/",
       "device_category": "desktop",
       "browser": "Chrome",
       "active_users": 1,
       "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 6.864935
+      "page_views": 4,
+      "avg_session_duration": 1241.059569
+    },
+    {
+      "date": "20261206",
+      "page_path": "/tenormusica/articles/ai-app-builder-comparison-2026",
+      "page_title": "AIフロントエンドツール5選徹底比較 Lovable/v0/Stitch/Figma MCP/Pencil.dev【2026】",
+      "country": "Japan",
+      "session_source": "google",
+      "page_referrer": "https://www.google.com/",
+      "landing_page": "(not set)",
+      "device_category": "desktop",
+      "browser": "Chrome",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 0,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261206",
+      "page_path": "/tenormusica/articles/ai-app-builder-comparison-2026",
+      "page_title": "AIフロントエンドツール5選徹底比較 Lovable/v0/Stitch/Figma MCP/Pencil.dev【2026】",
+      "country": "Japan",
+      "session_source": "google",
+      "page_referrer": "https://www.google.com/",
+      "landing_page": "/tenormusica/articles/ai-app-builder-comparison-2026",
+      "device_category": "desktop",
+      "browser": "Chrome",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 2,
+      "avg_session_duration": 43.87698
     },
     {
       "date": "20261206",
@@ -10014,6 +9849,21 @@
       "landing_page": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
       "device_category": "desktop",
       "browser": "Chrome",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261206",
+      "page_path": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
+      "page_title": "AnthropicがAI SREの限界を公式認定。「相関関係を因果関係と誤認し続ける」",
+      "country": "Japan",
+      "session_source": "google",
+      "page_referrer": "https://www.google.com/",
+      "landing_page": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
+      "device_category": "mobile",
+      "browser": "Safari",
       "active_users": 1,
       "sessions": 1,
       "page_views": 1,
@@ -10080,31 +9930,181 @@
       "avg_session_duration": 2.1541
     },
     {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
-      "page_title": "AnthropicがAI SREの限界を公式認定。「相関関係を因果関係と誤認し続ける」",
-      "country": "Japan",
-      "session_source": "google",
+      "date": "20261207",
+      "page_path": "/portfolio/",
+      "page_title": "Urayaha Days - AI Engineer & AI Designer",
+      "country": "Singapore",
+      "session_source": "(direct)",
       "page_referrer": "",
-      "landing_page": "(not set)",
+      "landing_page": "/portfolio",
       "device_category": "desktop",
       "browser": "Chrome",
-      "active_users": 0,
+      "active_users": 1,
       "sessions": 1,
-      "page_views": 0,
+      "page_views": 1,
       "avg_session_duration": 0.0
     },
     {
-      "date": "20261106",
-      "page_path": "/tenormusica/articles/codex-vs-claude-code-review-advantages-2026",
-      "page_title": "Codex vs Claude Code：コードレビューでCodexが選ばれる4つの理由",
+      "date": "20261207",
+      "page_path": "/tenormusica/articles/ai-app-builder-comparison-2026",
+      "page_title": "AIフロントエンドツール5選徹底比較 Lovable/v0/Stitch/Figma MCP/Pencil.dev【2026】",
       "country": "Japan",
       "session_source": "google",
       "page_referrer": "https://www.google.com/",
-      "landing_page": "/tenormusica/articles/codex-vs-claude-code-review-advantages-2026",
+      "landing_page": "/tenormusica/articles/ai-app-builder-comparison-2026",
       "device_category": "desktop",
       "browser": "Chrome",
-      "active_users": 0,
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 12.877612
+    },
+    {
+      "date": "20261207",
+      "page_path": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
+      "page_title": "AnthropicがAI SREの限界を公式認定。「相関関係を因果関係と誤認し続ける」",
+      "country": "Japan",
+      "session_source": "login.microsoftonline.com",
+      "page_referrer": "",
+      "landing_page": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
+      "device_category": "desktop",
+      "browser": "Edge",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261207",
+      "page_path": "/tenormusica/articles/claude-skill-creator-evals-2026",
+      "page_title": "スキルクリエイターにeval自動生成が追加 — Agent Skillsのベンチマークとモデル更新対応が変わる",
+      "country": "Japan",
+      "session_source": "(direct)",
+      "page_referrer": "",
+      "landing_page": "/tenormusica/articles/claude-skill-creator-evals-2026",
+      "device_category": "desktop",
+      "browser": "Chrome",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261207",
+      "page_path": "/tenormusica/articles/claude-skill-creator-evals-2026",
+      "page_title": "スキルクリエイターにeval自動生成が追加 — Agent Skillsのベンチマークとモデル更新対応が変わる",
+      "country": "Japan",
+      "session_source": "bing",
+      "page_referrer": "https://www.bing.com/",
+      "landing_page": "/tenormusica/articles/claude-skill-creator-evals-2026",
+      "device_category": "desktop",
+      "browser": "Edge",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 2,
+      "avg_session_duration": 217.633607
+    },
+    {
+      "date": "20261207",
+      "page_path": "/tenormusica/articles/claude-skill-creator-evals-2026",
+      "page_title": "スキルクリエイターにeval自動生成が追加 — Agent Skillsのベンチマークとモデル更新対応が変わる",
+      "country": "Japan",
+      "session_source": "teams.public.onecdn.static.microsoft",
+      "page_referrer": "https://teams.public.onecdn.static.microsoft/",
+      "landing_page": "/tenormusica/articles/claude-skill-creator-evals-2026",
+      "device_category": "desktop",
+      "browser": "Edge",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261207",
+      "page_path": "/tenormusica/articles/claude-soul-document-discovery-original",
+      "page_title": "ClaudeのAIには「魂の文書」が埋め込まれていた——14000トークンの発見が意味すること",
+      "country": "Japan",
+      "session_source": "google",
+      "page_referrer": "https://www.google.com/",
+      "landing_page": "/tenormusica/articles/claude-soul-document-discovery-original",
+      "device_category": "mobile",
+      "browser": "Safari",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 97.819458
+    },
+    {
+      "date": "20261207",
+      "page_path": "/tenormusica/articles/cursor-2-composer-parallel-agents-2025",
+      "page_title": "Cursor 2.0で8つのAIエージェントが並列稼働 - Composerモデルの裏側",
+      "country": "Japan",
+      "session_source": "google",
+      "page_referrer": "https://www.google.com/",
+      "landing_page": "/tenormusica/articles/cursor-2-composer-parallel-agents-2025",
+      "device_category": "desktop",
+      "browser": "Firefox",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261207",
+      "page_path": "/tenormusica/articles/gemini-3-pro-preview-release",
+      "page_title": "Gemini 3 Pro が LMArena 1501 Elo達成 - GPT-5.1・Claude 4.5を上回る歴史的スコア",
+      "country": "Japan",
+      "session_source": "(direct)",
+      "page_referrer": "",
+      "landing_page": "/tenormusica/articles/gemini-3-pro-preview-release",
+      "device_category": "desktop",
+      "browser": "Chrome",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261207",
+      "page_path": "/tenormusica/articles/karpathy-nanochat-100-dollar-llm",
+      "page_title": "Karpathyが$100でChatGPT作る8000行コード公開 - nanochat",
+      "country": "Japan",
+      "session_source": "google",
+      "page_referrer": "https://www.google.com/",
+      "landing_page": "/tenormusica/articles/karpathy-nanochat-100-dollar-llm",
+      "device_category": "desktop",
+      "browser": "Chrome",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 58.242322
+    },
+    {
+      "date": "20261207",
+      "page_path": "/tenormusica/articles/swe-bench-pro-coding-ai-benchmark",
+      "page_title": "SWE-Bench Pro登場: AIコーディングエージェントの限界が露呈",
+      "country": "Japan",
+      "session_source": "bing",
+      "page_referrer": "https://www.bing.com/",
+      "landing_page": "/tenormusica/articles/swe-bench-pro-coding-ai-benchmark",
+      "device_category": "desktop",
+      "browser": "Edge",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261207",
+      "page_path": "/tokusho",
+      "page_title": "特定商取引法に基づく表記 | Ezlize / 幸田 晃典",
+      "country": "Japan",
+      "session_source": "google",
+      "page_referrer": "https://www.google.co.jp/",
+      "landing_page": "/tokusho",
+      "device_category": "desktop",
+      "browser": "Chrome",
+      "active_users": 1,
       "sessions": 1,
       "page_views": 1,
       "avg_session_duration": 0.0
@@ -10738,6 +10738,66 @@
       "sessions": 1,
       "page_views": 1,
       "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261206",
+      "page_path": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
+      "page_title": "Remotion Agent Skillsの本当の強みは「AIが動画の中身を理解できる」こと",
+      "country": "Japan",
+      "session_source": "google",
+      "page_referrer": "https://www.google.com/",
+      "landing_page": "(not set)",
+      "device_category": "desktop",
+      "browser": "Chrome",
+      "active_users": 0,
+      "sessions": 1,
+      "page_views": 0,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261207",
+      "page_path": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
+      "page_title": "AnthropicがAI SREの限界を公式認定。「相関関係を因果関係と誤認し続ける」",
+      "country": "Japan",
+      "session_source": "google",
+      "page_referrer": "https://www.google.com/",
+      "landing_page": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
+      "device_category": "mobile",
+      "browser": "Safari",
+      "active_users": 0,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261207",
+      "page_path": "/tenormusica/articles/codex-vs-claude-code-review-advantages-2026",
+      "page_title": "Codex vs Claude Code：コードレビューでCodexが選ばれる4つの理由",
+      "country": "Japan",
+      "session_source": "gemini.google.com",
+      "page_referrer": "https://gemini.google.com/",
+      "landing_page": "",
+      "device_category": "desktop",
+      "browser": "Chrome",
+      "active_users": 0,
+      "sessions": 1,
+      "page_views": 0,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261207",
+      "page_path": "/tenormusica/articles/cursor-2-composer-parallel-agents-2025",
+      "page_title": "Cursor 2.0で8つのAIエージェントが並列稼働 - Composerモデルの裏側",
+      "country": "Japan",
+      "session_source": "google",
+      "page_referrer": "https://www.google.com/",
+      "landing_page": "",
+      "device_category": "desktop",
+      "browser": "Firefox",
+      "active_users": 0,
+      "sessions": 1,
+      "page_views": 0,
+      "avg_session_duration": 0.0
     }
   ],
   "project_clicks": [],
@@ -10762,20 +10822,29 @@
     {
       "page_path": "/tenormusica/articles/anthropic-ai-engineering-deep-dive-2026",
       "page_title": "Anthropic社内調査が明かすAI時代のエンジニアリング：生産性革命の裏側にある技能喪失・雇用不安・評価法の進化",
-      "users": 7,
-      "sessions": 7,
-      "page_views": 7,
-      "avg_time_seconds": 217.74,
-      "avg_time_formatted": "3m 37s"
+      "users": 6,
+      "sessions": 6,
+      "page_views": 6,
+      "avg_time_seconds": 254.03,
+      "avg_time_formatted": "4m 14s"
     },
     {
       "page_path": "/tenormusica/articles/claude-skill-creator-evals-2026",
       "page_title": "スキルクリエイターにeval自動生成が追加 — Agent Skillsのベンチマークとモデル更新対応が変わる",
-      "users": 19,
-      "sessions": 20,
-      "page_views": 18,
-      "avg_time_seconds": 209.4,
-      "avg_time_formatted": "3m 29s"
+      "users": 21,
+      "sessions": 22,
+      "page_views": 21,
+      "avg_time_seconds": 200.26,
+      "avg_time_formatted": "3m 20s"
+    },
+    {
+      "page_path": "/tenormusica/articles/ai-screen-capture-tools-2025",
+      "page_title": "AIエージェントのための画面キャプチャツールを作った話",
+      "users": 21,
+      "sessions": 27,
+      "page_views": 29,
+      "avg_time_seconds": 189.35,
+      "avg_time_formatted": "3m 9s"
     },
     {
       "page_path": "/portfolio/projects.html",
@@ -10787,40 +10856,13 @@
       "avg_time_formatted": "3m 4s"
     },
     {
-      "page_path": "/tenormusica/articles/ai-screen-capture-tools-2025",
-      "page_title": "AIエージェントのための画面キャプチャツールを作った話",
-      "users": 22,
-      "sessions": 28,
-      "page_views": 30,
-      "avg_time_seconds": 182.95,
-      "avg_time_formatted": "3m 2s"
-    },
-    {
       "page_path": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
       "page_title": "Remotion Agent Skillsの本当の強みは「AIが動画の中身を理解できる」こと",
-      "users": 89,
-      "sessions": 100,
-      "page_views": 95,
-      "avg_time_seconds": 165.48,
-      "avg_time_formatted": "2m 45s"
-    },
-    {
-      "page_path": "/tenormusica/articles/swe-bench-pro-coding-ai-benchmark",
-      "page_title": "SWE-Bench Pro登場: AIコーディングエージェントの限界が露呈",
-      "users": 7,
-      "sessions": 7,
-      "page_views": 6,
-      "avg_time_seconds": 158.98,
-      "avg_time_formatted": "2m 38s"
-    },
-    {
-      "page_path": "/tenormusica/articles/ai-app-builder-comparison-2026",
-      "page_title": "AIフロントエンドツール5選徹底比較 Lovable/v0/Stitch/Figma MCP/Pencil.dev【2026】",
-      "users": 24,
-      "sessions": 28,
-      "page_views": 29,
-      "avg_time_seconds": 151.06,
-      "avg_time_formatted": "2m 31s"
+      "users": 86,
+      "sessions": 98,
+      "page_views": 93,
+      "avg_time_seconds": 168.63,
+      "avg_time_formatted": "2m 48s"
     },
     {
       "page_path": "/tenormusica/articles/anthropic-llm-poisoning-research",
@@ -10830,6 +10872,24 @@
       "page_views": 1,
       "avg_time_seconds": 142.0,
       "avg_time_formatted": "2m 22s"
+    },
+    {
+      "page_path": "/tenormusica/articles/ai-app-builder-comparison-2026",
+      "page_title": "AIフロントエンドツール5選徹底比較 Lovable/v0/Stitch/Figma MCP/Pencil.dev【2026】",
+      "users": 26,
+      "sessions": 30,
+      "page_views": 31,
+      "avg_time_seconds": 141.42,
+      "avg_time_formatted": "2m 21s"
+    },
+    {
+      "page_path": "/tenormusica/articles/swe-bench-pro-coding-ai-benchmark",
+      "page_title": "SWE-Bench Pro登場: AIコーディングエージェントの限界が露呈",
+      "users": 8,
+      "sessions": 8,
+      "page_views": 7,
+      "avg_time_seconds": 139.11,
+      "avg_time_formatted": "2m 19s"
     },
     {
       "page_path": "/tenormusica/articles/anthropic-context-engineering-agents",
@@ -10843,11 +10903,20 @@
     {
       "page_path": "/tenormusica/articles/chatgpt-memory-no-rag-2025",
       "page_title": "ChatGPTの記憶システムはRAGを使っていなかった - 4層アーキテクチャの衝撃",
-      "users": 11,
-      "sessions": 11,
-      "page_views": 11,
-      "avg_time_seconds": 120.24,
-      "avg_time_formatted": "2m 0s"
+      "users": 10,
+      "sessions": 10,
+      "page_views": 10,
+      "avg_time_seconds": 132.26,
+      "avg_time_formatted": "2m 12s"
+    },
+    {
+      "page_path": "/tenormusica",
+      "page_title": "UrayahaDaysさんのプロフィール | Zenn",
+      "users": 9,
+      "sessions": 9,
+      "page_views": 9,
+      "avg_time_seconds": 122.02,
+      "avg_time_formatted": "2m 2s"
     },
     {
       "page_path": "/tenormusica/articles/x-grok-algorithm-quality-over-quantity-2025",
@@ -10859,13 +10928,13 @@
       "avg_time_formatted": "1m 59s"
     },
     {
-      "page_path": "/tenormusica",
-      "page_title": "UrayahaDaysさんのプロフィール | Zenn",
-      "users": 10,
-      "sessions": 10,
-      "page_views": 10,
-      "avg_time_seconds": 109.81,
-      "avg_time_formatted": "1m 49s"
+      "page_path": "/",
+      "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
+      "users": 39,
+      "sessions": 40,
+      "page_views": 47,
+      "avg_time_seconds": 78.82,
+      "avg_time_formatted": "1m 18s"
     },
     {
       "page_path": "/tenormusica/articles/aeo-inverted-pyramid-ai-search-2026",
@@ -10888,28 +10957,28 @@
     {
       "page_path": "/tenormusica/articles/claude-code-web-release-2025-v2",
       "page_title": "Claude Code がウェブ・iOS版を正式リリース！CLI版との違いなど",
-      "users": 17,
-      "sessions": 17,
-      "page_views": 18,
-      "avg_time_seconds": 71.83,
-      "avg_time_formatted": "1m 11s"
+      "users": 16,
+      "sessions": 16,
+      "page_views": 17,
+      "avg_time_seconds": 76.31,
+      "avg_time_formatted": "1m 16s"
     },
     {
       "page_path": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
       "page_title": "AnthropicがAI SREの限界を公式認定。「相関関係を因果関係と誤認し続ける」",
-      "users": 79,
-      "sessions": 102,
+      "users": 77,
+      "sessions": 100,
       "page_views": 90,
-      "avg_time_seconds": 62.24,
-      "avg_time_formatted": "1m 2s"
+      "avg_time_seconds": 63.38,
+      "avg_time_formatted": "1m 3s"
     },
     {
       "page_path": "/tenormusica/articles/claude-code-headless-subscription-discovery-2025",
       "page_title": "Claude CodeでSkillsを定期実行で自動化する方法",
-      "users": 41,
-      "sessions": 57,
-      "page_views": 52,
-      "avg_time_seconds": 60.1,
+      "users": 40,
+      "sessions": 56,
+      "page_views": 51,
+      "avg_time_seconds": 60.45,
       "avg_time_formatted": "1m 0s"
     },
     {
@@ -10920,32 +10989,23 @@
       "page_views": 1,
       "avg_time_seconds": 51.09,
       "avg_time_formatted": "0m 51s"
-    },
-    {
-      "page_path": "/",
-      "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
-      "users": 36,
-      "sessions": 37,
-      "page_views": 40,
-      "avg_time_seconds": 50.94,
-      "avg_time_formatted": "0m 50s"
     }
   ],
   "device_browser": {
     "devices": [
       {
         "device": "desktop",
-        "users": 645,
-        "sessions": 705,
-        "page_views": 667,
-        "percentage": 86.7
+        "users": 650,
+        "sessions": 711,
+        "page_views": 678,
+        "percentage": 86.8
       },
       {
         "device": "mobile",
         "users": 92,
-        "sessions": 103,
-        "page_views": 111,
-        "percentage": 12.4
+        "sessions": 104,
+        "page_views": 112,
+        "percentage": 12.3
       },
       {
         "device": "tablet",
@@ -10958,38 +11018,38 @@
     "browsers": [
       {
         "browser": "Chrome",
-        "users": 540,
-        "sessions": 581,
-        "page_views": 562,
+        "users": 544,
+        "sessions": 585,
+        "page_views": 571,
         "percentage": 72.6
       },
       {
         "browser": "Edge",
-        "users": 89,
-        "sessions": 111,
-        "page_views": 98,
+        "users": 90,
+        "sessions": 112,
+        "page_views": 100,
         "percentage": 12.0
       },
       {
         "browser": "Safari",
         "users": 69,
-        "sessions": 81,
-        "page_views": 88,
-        "percentage": 9.3
+        "sessions": 82,
+        "page_views": 89,
+        "percentage": 9.2
       },
       {
         "browser": "(not set)",
-        "users": 25,
-        "sessions": 25,
-        "page_views": 25,
-        "percentage": 3.4
+        "users": 24,
+        "sessions": 24,
+        "page_views": 24,
+        "percentage": 3.2
       },
       {
         "browser": "Firefox",
-        "users": 11,
-        "sessions": 11,
-        "page_views": 9,
-        "percentage": 1.5
+        "users": 12,
+        "sessions": 13,
+        "page_views": 10,
+        "percentage": 1.6
       },
       {
         "browser": "Safari (in-app)",
@@ -11017,23 +11077,32 @@
   "site_comparison_daily": {
     "summary": {
       "c2c_total_page_views": 6,
-      "b2b_total_page_views": 235,
+      "b2b_total_page_views": 247,
       "c2c_total_sessions": 6,
-      "b2b_total_sessions": 231,
+      "b2b_total_sessions": 240,
       "c2c_total_users": 6,
-      "b2b_total_users": 230,
+      "b2b_total_users": 239,
       "days_with_c2c_traffic": 4,
-      "days_with_b2b_traffic": 21
+      "days_with_b2b_traffic": 22
     },
     "daily": [
+      {
+        "date": "2026-12-07",
+        "c2c_page_views": 1,
+        "c2c_sessions": 1,
+        "c2c_users": 1,
+        "b2b_page_views": 5,
+        "b2b_sessions": 5,
+        "b2b_users": 5
+      },
       {
         "date": "2026-12-06",
         "c2c_page_views": 0,
         "c2c_sessions": 0,
         "c2c_users": 0,
-        "b2b_page_views": 5,
-        "b2b_sessions": 5,
-        "b2b_users": 5
+        "b2b_page_views": 12,
+        "b2b_sessions": 9,
+        "b2b_users": 9
       },
       {
         "date": "2026-12-05",
@@ -11295,15 +11364,6 @@
         "b2b_page_views": 12,
         "b2b_sessions": 12,
         "b2b_users": 12
-      },
-      {
-        "date": "2026-11-06",
-        "c2c_page_views": 1,
-        "c2c_sessions": 1,
-        "c2c_users": 1,
-        "b2b_page_views": 0,
-        "b2b_sessions": 0,
-        "b2b_users": 0
       }
     ]
   },
@@ -11369,9 +11429,9 @@
   },
   "traffic_attribution": {
     "summary": {
-      "total_active_users": 229,
-      "total_sessions": 230,
-      "total_page_views": 235,
+      "total_active_users": 238,
+      "total_sessions": 239,
+      "total_page_views": 247,
       "source_medium": [
         {
           "source_medium": "(direct) / (none)",
@@ -11381,9 +11441,9 @@
         },
         {
           "source_medium": "google / organic",
-          "active_users": 4,
-          "sessions": 4,
-          "page_views": 4
+          "active_users": 13,
+          "sessions": 13,
+          "page_views": 16
         },
         {
           "source_medium": "serpcraft.online / referral",
@@ -11401,9 +11461,9 @@
         },
         {
           "campaign": "(organic)",
-          "active_users": 4,
-          "sessions": 4,
-          "page_views": 4
+          "active_users": 13,
+          "sessions": 13,
+          "page_views": 16
         },
         {
           "campaign": "(referral)",
@@ -11420,25 +11480,31 @@
           "page_views": 229
         },
         {
+          "referrer": "https://www.google.com/",
+          "active_users": 5,
+          "sessions": 5,
+          "page_views": 8
+        },
+        {
+          "referrer": "https://ezlize.com/tokusho",
+          "active_users": 4,
+          "sessions": 4,
+          "page_views": 4
+        },
+        {
           "referrer": "https://ezlize.com/",
           "active_users": 3,
           "sessions": 3,
           "page_views": 3
         },
         {
-          "referrer": "https://www.serpcraft.online/",
-          "active_users": 1,
-          "sessions": 1,
-          "page_views": 1
-        },
-        {
-          "referrer": "https://ezlize.com/tokusho",
-          "active_users": 1,
-          "sessions": 1,
-          "page_views": 1
-        },
-        {
           "referrer": "https://www.google.co.jp/",
+          "active_users": 2,
+          "sessions": 2,
+          "page_views": 2
+        },
+        {
+          "referrer": "https://www.serpcraft.online/",
           "active_users": 1,
           "sessions": 1,
           "page_views": 1
@@ -11447,49 +11513,7 @@
     },
     "rows": [
       {
-        "date": "2026-12-06",
-        "landing_page": "/",
-        "page_path": "/",
-        "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
-        "session_source": "(direct)",
-        "session_medium": "(none)",
-        "session_campaign": "(direct)",
-        "session_content": "",
-        "page_referrer": "",
-        "active_users": 1,
-        "sessions": 1,
-        "page_views": 1
-      },
-      {
-        "date": "2026-12-06",
-        "landing_page": "/tokusho",
-        "page_path": "/",
-        "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
-        "session_source": "google",
-        "session_medium": "organic",
-        "session_campaign": "(organic)",
-        "session_content": "",
-        "page_referrer": "",
-        "active_users": 1,
-        "sessions": 1,
-        "page_views": 1
-      },
-      {
-        "date": "2026-12-06",
-        "landing_page": "/tokusho",
-        "page_path": "/",
-        "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
-        "session_source": "google",
-        "session_medium": "organic",
-        "session_campaign": "(organic)",
-        "session_content": "",
-        "page_referrer": "https://ezlize.com/",
-        "active_users": 1,
-        "sessions": 1,
-        "page_views": 1
-      },
-      {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "landing_page": "/tokusho",
         "page_path": "/",
         "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
@@ -11498,6 +11522,118 @@
         "session_campaign": "(organic)",
         "session_content": "",
         "page_referrer": "https://ezlize.com/tokusho",
+        "active_users": 2,
+        "sessions": 2,
+        "page_views": 2
+      },
+      {
+        "date": "2026-12-07",
+        "landing_page": "/tokusho",
+        "page_path": "/tokusho",
+        "page_title": "特定商取引法に基づく表記 | Ezlize / 幸田 晃典",
+        "session_source": "google",
+        "session_medium": "organic",
+        "session_campaign": "(organic)",
+        "session_content": "",
+        "page_referrer": "https://www.google.com/",
+        "active_users": 2,
+        "sessions": 2,
+        "page_views": 2
+      },
+      {
+        "date": "2026-12-07",
+        "landing_page": "/tokusho",
+        "page_path": "/tokusho",
+        "page_title": "特定商取引法に基づく表記 | Ezlize / 幸田 晃典",
+        "session_source": "google",
+        "session_medium": "organic",
+        "session_campaign": "(organic)",
+        "session_content": "",
+        "page_referrer": "https://www.google.co.jp/",
+        "active_users": 1,
+        "sessions": 1,
+        "page_views": 1
+      },
+      {
+        "date": "2026-12-06",
+        "landing_page": "/tokusho",
+        "page_path": "/",
+        "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
+        "session_source": "google",
+        "session_medium": "organic",
+        "session_campaign": "(organic)",
+        "session_content": "(not set)",
+        "page_referrer": "https://ezlize.com/tokusho",
+        "active_users": 2,
+        "sessions": 2,
+        "page_views": 2
+      },
+      {
+        "date": "2026-12-06",
+        "landing_page": "/tokusho",
+        "page_path": "/tokusho",
+        "page_title": "特定商取引法に基づく表記 | Ezlize / 幸田 晃典",
+        "session_source": "google",
+        "session_medium": "organic",
+        "session_campaign": "(organic)",
+        "session_content": "(not set)",
+        "page_referrer": "https://www.google.com/",
+        "active_users": 2,
+        "sessions": 2,
+        "page_views": 2
+      },
+      {
+        "date": "2026-12-06",
+        "landing_page": "/",
+        "page_path": "/",
+        "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
+        "session_source": "(direct)",
+        "session_medium": "(none)",
+        "session_campaign": "(direct)",
+        "session_content": "(not set)",
+        "page_referrer": "",
+        "active_users": 1,
+        "sessions": 1,
+        "page_views": 1
+      },
+      {
+        "date": "2026-12-06",
+        "landing_page": "/",
+        "page_path": "/",
+        "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
+        "session_source": "google",
+        "session_medium": "organic",
+        "session_campaign": "(organic)",
+        "session_content": "(not set)",
+        "page_referrer": "https://www.google.com/",
+        "active_users": 1,
+        "sessions": 1,
+        "page_views": 4
+      },
+      {
+        "date": "2026-12-06",
+        "landing_page": "/tokusho",
+        "page_path": "/",
+        "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
+        "session_source": "google",
+        "session_medium": "organic",
+        "session_campaign": "(organic)",
+        "session_content": "(not set)",
+        "page_referrer": "",
+        "active_users": 1,
+        "sessions": 1,
+        "page_views": 1
+      },
+      {
+        "date": "2026-12-06",
+        "landing_page": "/tokusho",
+        "page_path": "/",
+        "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
+        "session_source": "google",
+        "session_medium": "organic",
+        "session_campaign": "(organic)",
+        "session_content": "(not set)",
+        "page_referrer": "https://ezlize.com/",
         "active_users": 1,
         "sessions": 1,
         "page_views": 1
@@ -11510,7 +11646,7 @@
         "session_source": "google",
         "session_medium": "organic",
         "session_campaign": "(organic)",
-        "session_content": "",
+        "session_content": "(not set)",
         "page_referrer": "https://www.google.co.jp/",
         "active_users": 1,
         "sessions": 1,
