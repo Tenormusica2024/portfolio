@@ -1,6 +1,6 @@
 {
   "schema_version": "2026-05-13.service-rankings.v2",
-  "generated_at": "2026-12-09T05:10:14+00:00",
+  "generated_at": "2026-12-10T09:03:56+00:00",
   "project": "AI Tool Trend Analysis",
   "ranking_policy": {
     "primary_scope": "AI generation services plus AI coding agent CLI momentum/share proxy",
@@ -20,42 +20,42 @@
       "name": "Artificial Analysis Text to Image Leaderboard",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image/",
       "usage": "Blind human-preference Elo ranking for image generation services/models.",
-      "checked_at": "2026-12-09T05:10:14+00:00"
+      "checked_at": "2026-12-10T09:03:56+00:00"
     },
     {
       "key": "aa_video_t2v",
       "name": "Artificial Analysis Text to Video Leaderboard",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
       "usage": "Blind human-preference Elo ranking for text-to-video generation.",
-      "checked_at": "2026-12-09T05:10:14+00:00"
+      "checked_at": "2026-12-10T09:03:56+00:00"
     },
     {
       "key": "aa_video_i2v",
       "name": "Artificial Analysis Image to Video Leaderboard",
       "url": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
       "usage": "Blind human-preference Elo ranking for image-to-video generation, including with-audio FAQ rankings.",
-      "checked_at": "2026-12-09T05:10:14+00:00"
+      "checked_at": "2026-12-10T09:03:56+00:00"
     },
     {
       "key": "openai_gpt_image_2",
       "name": "OpenAI GPT Image 2 model docs",
       "url": "https://developers.openai.com/api/docs/models/gpt-image-2",
       "usage": "Official model availability and capability reference for GPT Image 2.",
-      "checked_at": "2026-12-09T05:10:14+00:00"
+      "checked_at": "2026-12-10T09:03:56+00:00"
     },
     {
       "key": "bytedance_seedance_2",
       "name": "ByteDance Seedance 2.0 official page",
       "url": "https://seed.bytedance.com/en/seedance2_0",
       "usage": "Official model capability and multimodal service reference for Seedance 2.0.",
-      "checked_at": "2026-12-09T05:10:14+00:00"
+      "checked_at": "2026-12-10T09:03:56+00:00"
     },
     {
       "key": "npm_downloads_api",
       "name": "npm Downloads API",
       "url": "https://api.npmjs.org/downloads/range/",
       "usage": "Objective package downloads for CLI coding agents. The dashboard uses 30 complete days of daily downloads and ranks by median daily share to reduce release/automation spike distortion. This is a momentum/share proxy, not exact active users.",
-      "checked_at": "2026-12-09T05:10:14+00:00"
+      "checked_at": "2026-12-10T09:03:56+00:00"
     }
   ],
   "categories": [
@@ -383,10 +383,10 @@
       "summary_ja": "Codex、Claude Code、Gemini CLIなどnpm配布CLIの直近30完了日の日次downloads中央値から、対象パッケージ内シェアを算出。月間合計はリリース/自動更新スパイクで歪みやすいため、実ユーザー数ではなく利用モメンタムに近い安定寄りの客観API指標として扱います。",
       "summary_en": "Tracked share of median daily npm downloads across the last 30 complete days for CLI coding agents such as Codex, Claude Code, and Gemini CLI. This is an objective momentum proxy, not active-user market share; median daily ranking reduces raw monthly spike distortion.",
       "metric": "npm_30_complete_day_median_daily_download_share_within_tracked_cli_agents",
-      "period_start": "2026-11-09",
-      "period_end": "2026-12-08",
-      "total_median_daily_downloads": 6820974,
-      "total_downloads_last_month_raw": 203807394,
+      "period_start": "2026-11-10",
+      "period_end": "2026-12-09",
+      "total_median_daily_downloads": 6848812,
+      "total_downloads_last_month_raw": 206469738,
       "query_errors": [],
       "items": [
         {
@@ -397,16 +397,16 @@
           "url": "https://www.npmjs.com/package/@openai/codex",
           "package": "@openai/codex",
           "metric_label": "% of tracked median daily npm downloads",
-          "metric_value": 59.9,
-          "metric_value_display": "59.9%",
-          "median_daily_downloads": 4087631,
-          "average_daily_downloads": 3813628,
+          "metric_value": 60.6,
+          "metric_value_display": "60.6%",
+          "median_daily_downloads": 4147310,
+          "average_daily_downloads": 3834492,
           "max_daily_downloads": 4983979,
-          "downloads_last_month": 117007173,
-          "raw_last_month_share_pct": 57.4,
+          "downloads_last_month": 118911511,
+          "raw_last_month_share_pct": 57.6,
           "secondary_metric_label": "median daily npm downloads",
-          "secondary_metric_display": "4,087,631",
-          "metric_detail": "4,087,631 median daily npm downloads from 2026-11-09 to 2026-12-08. Raw npm last-month total was 117,007,173 (57.4% of tracked raw total), but raw totals can be distorted by release/update automation spikes, so median daily share is used for ranking.",
+          "secondary_metric_display": "4,147,310",
+          "metric_detail": "4,147,310 median daily npm downloads from 2026-11-10 to 2026-12-09. Raw npm last-month total was 118,911,511 (57.6% of tracked raw total), but raw totals can be distorted by release/update automation spikes, so median daily share is used for ranking.",
           "availability": "npm CLI package",
           "source_refs": [
             "npm_downloads_api"
@@ -426,16 +426,16 @@
           "url": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
           "package": "@anthropic-ai/claude-code",
           "metric_label": "% of tracked median daily npm downloads",
-          "metric_value": 31.0,
-          "metric_value_display": "31.0%",
-          "median_daily_downloads": 2113157,
-          "average_daily_downloads": 2239260,
+          "metric_value": 30.3,
+          "metric_value_display": "30.3%",
+          "median_daily_downloads": 2074775,
+          "average_daily_downloads": 2203590,
           "max_daily_downloads": 4467037,
-          "downloads_last_month": 68451134,
-          "raw_last_month_share_pct": 33.6,
+          "downloads_last_month": 68988487,
+          "raw_last_month_share_pct": 33.4,
           "secondary_metric_label": "median daily npm downloads",
-          "secondary_metric_display": "2,113,157",
-          "metric_detail": "2,113,157 median daily npm downloads from 2026-11-09 to 2026-12-08. Raw npm last-month total was 68,451,134 (33.6% of tracked raw total), but raw totals can be distorted by release/update automation spikes, so median daily share is used for ranking.",
+          "secondary_metric_display": "2,074,775",
+          "metric_detail": "2,074,775 median daily npm downloads from 2026-11-10 to 2026-12-09. Raw npm last-month total was 68,988,487 (33.4% of tracked raw total), but raw totals can be distorted by release/update automation spikes, so median daily share is used for ranking.",
           "availability": "npm CLI package",
           "source_refs": [
             "npm_downloads_api"
@@ -457,14 +457,14 @@
           "metric_label": "% of tracked median daily npm downloads",
           "metric_value": 7.6,
           "metric_value_display": "7.6%",
-          "median_daily_downloads": 518038,
-          "average_daily_downloads": 493588,
+          "median_daily_downloads": 523132,
+          "average_daily_downloads": 495407,
           "max_daily_downloads": 732658,
-          "downloads_last_month": 15220758,
-          "raw_last_month_share_pct": 7.5,
+          "downloads_last_month": 15344089,
+          "raw_last_month_share_pct": 7.4,
           "secondary_metric_label": "median daily npm downloads",
-          "secondary_metric_display": "518,038",
-          "metric_detail": "518,038 median daily npm downloads from 2026-11-09 to 2026-12-08. Raw npm last-month total was 15,220,758 (7.5% of tracked raw total), but raw totals can be distorted by release/update automation spikes, so median daily share is used for ranking.",
+          "secondary_metric_display": "523,132",
+          "metric_detail": "523,132 median daily npm downloads from 2026-11-10 to 2026-12-09. Raw npm last-month total was 15,344,089 (7.4% of tracked raw total), but raw totals can be distorted by release/update automation spikes, so median daily share is used for ranking.",
           "availability": "npm CLI package",
           "source_refs": [
             "npm_downloads_api"
@@ -485,14 +485,14 @@
           "metric_label": "% of tracked median daily npm downloads",
           "metric_value": 1.1,
           "metric_value_display": "1.1%",
-          "median_daily_downloads": 76166,
-          "average_daily_downloads": 73066,
+          "median_daily_downloads": 77645,
+          "average_daily_downloads": 74381,
           "max_daily_downloads": 109223,
-          "downloads_last_month": 2231081,
+          "downloads_last_month": 2295916,
           "raw_last_month_share_pct": 1.1,
           "secondary_metric_label": "median daily npm downloads",
-          "secondary_metric_display": "76,166",
-          "metric_detail": "76,166 median daily npm downloads from 2026-11-09 to 2026-12-08. Raw npm last-month total was 2,231,081 (1.1% of tracked raw total), but raw totals can be distorted by release/update automation spikes, so median daily share is used for ranking.",
+          "secondary_metric_display": "77,645",
+          "metric_detail": "77,645 median daily npm downloads from 2026-11-10 to 2026-12-09. Raw npm last-month total was 2,295,916 (1.1% of tracked raw total), but raw totals can be distorted by release/update automation spikes, so median daily share is used for ranking.",
           "availability": "npm CLI package",
           "source_refs": [
             "npm_downloads_api"
@@ -515,13 +515,13 @@
           "metric_value": 0.4,
           "metric_value_display": "0.4%",
           "median_daily_downloads": 25083,
-          "average_daily_downloads": 27679,
-          "max_daily_downloads": 58719,
-          "downloads_last_month": 859324,
+          "average_daily_downloads": 28073,
+          "max_daily_downloads": 60927,
+          "downloads_last_month": 891303,
           "raw_last_month_share_pct": 0.4,
           "secondary_metric_label": "median daily npm downloads",
           "secondary_metric_display": "25,083",
-          "metric_detail": "25,083 median daily npm downloads from 2026-11-09 to 2026-12-08. Raw npm last-month total was 859,324 (0.4% of tracked raw total), but raw totals can be distorted by release/update automation spikes, so median daily share is used for ranking.",
+          "metric_detail": "25,083 median daily npm downloads from 2026-11-10 to 2026-12-09. Raw npm last-month total was 891,303 (0.4% of tracked raw total), but raw totals can be distorted by release/update automation spikes, so median daily share is used for ranking.",
           "availability": "npm CLI package",
           "source_refs": [
             "npm_downloads_api"
@@ -542,14 +542,14 @@
           "metric_label": "% of tracked median daily npm downloads",
           "metric_value": 0.0,
           "metric_value_display": "0.0%",
-          "median_daily_downloads": 898,
-          "average_daily_downloads": 1251,
+          "median_daily_downloads": 867,
+          "average_daily_downloads": 1206,
           "max_daily_downloads": 2643,
-          "downloads_last_month": 37924,
+          "downloads_last_month": 38432,
           "raw_last_month_share_pct": 0.0,
           "secondary_metric_label": "median daily npm downloads",
-          "secondary_metric_display": "898",
-          "metric_detail": "898 median daily npm downloads from 2026-11-09 to 2026-12-08. Raw npm last-month total was 37,924 (0.0% of tracked raw total), but raw totals can be distorted by release/update automation spikes, so median daily share is used for ranking.",
+          "secondary_metric_display": "867",
+          "metric_detail": "867 median daily npm downloads from 2026-11-10 to 2026-12-09. Raw npm last-month total was 38,432 (0.0% of tracked raw total), but raw totals can be distorted by release/update automation spikes, so median daily share is used for ranking.",
           "availability": "npm CLI package",
           "source_refs": [
             "npm_downloads_api"
