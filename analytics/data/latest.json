@@ -1,16 +1,16 @@
 {
-  "collected_at": "2026-12-28T05:32:43.866224",
+  "collected_at": "2026-12-29T06:34:24.003654",
   "period": {
-    "start_date": "2026-11-28",
-    "end_date": "2026-12-28"
+    "start_date": "2026-11-29",
+    "end_date": "2026-12-29"
   },
   "summary": {
-    "total_users": 806,
+    "total_users": 808,
     "total_sessions": 866,
-    "total_page_views": 836,
+    "total_page_views": 837,
     "unique_countries": 20,
     "unique_pages": 316,
-    "unique_sources": 15,
+    "unique_sources": 16,
     "avg_page_views_per_session": 0.97
   },
   "details": [
@@ -223,36 +223,6 @@
       "sessions": 3,
       "page_views": 3,
       "avg_session_duration": 6.005300666666667
-    },
-    {
-      "date": "20261128",
-      "page_path": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
-      "page_title": "AnthropicがAI SREの限界を公式認定。「相関関係を因果関係と誤認し続ける」",
-      "country": "Japan",
-      "session_source": "google",
-      "page_referrer": "https://www.google.com/",
-      "landing_page": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
-      "device_category": "desktop",
-      "browser": "Chrome",
-      "active_users": 2,
-      "sessions": 2,
-      "page_views": 2,
-      "avg_session_duration": 0.0
-    },
-    {
-      "date": "20261128",
-      "page_path": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
-      "page_title": "Remotion Agent Skillsの本当の強みは「AIが動画の中身を理解できる」こと",
-      "country": "Japan",
-      "session_source": "google",
-      "page_referrer": "https://www.google.com/",
-      "landing_page": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
-      "device_category": "desktop",
-      "browser": "Chrome",
-      "active_users": 2,
-      "sessions": 3,
-      "page_views": 4,
-      "avg_session_duration": 524.4754246666666
     },
     {
       "date": "20261130",
@@ -645,79 +615,34 @@
       "avg_session_duration": 0.0
     },
     {
-      "date": "20261128",
-      "page_path": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
-      "page_title": "AnthropicがAI SREの限界を公式認定。「相関関係を因果関係と誤認し続ける」",
+      "date": "20261228",
+      "page_path": "/tenormusica/articles/ai-app-builder-comparison-2026",
+      "page_title": "AIフロントエンドツール5選徹底比較 Lovable/v0/Stitch/Figma MCP/Pencil.dev【2026】",
       "country": "Japan",
       "session_source": "google",
       "page_referrer": "https://www.google.com/",
-      "landing_page": "(not set)",
+      "landing_page": "/tenormusica/articles/ai-app-builder-comparison-2026",
       "device_category": "desktop",
       "browser": "Chrome",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 0,
-      "avg_session_duration": 0.0
-    },
-    {
-      "date": "20261128",
-      "page_path": "/tenormusica/articles/claude-mem-endless-mode-context-limit-2025",
-      "page_title": "Claude Codeの50回制限を20倍に拡張するclaude-mem - コンテキスト枯渇問題の解決策",
-      "country": "Japan",
-      "session_source": "google",
-      "page_referrer": "https://www.google.com/",
-      "landing_page": "/tenormusica/articles/claude-mem-endless-mode-context-limit-2025",
-      "device_category": "desktop",
-      "browser": "Firefox",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 246.988042
-    },
-    {
-      "date": "20261128",
-      "page_path": "/tenormusica/articles/codex-vs-claude-code-review-advantages-2026",
-      "page_title": "Codex vs Claude Code：コードレビューでCodexが選ばれる4つの理由",
-      "country": "Japan",
-      "session_source": "google",
-      "page_referrer": "https://www.google.com/",
-      "landing_page": "/tenormusica/articles/codex-vs-claude-code-review-advantages-2026",
-      "device_category": "mobile",
-      "browser": "Chrome",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 2,
-      "avg_session_duration": 182.170255
-    },
-    {
-      "date": "20261128",
-      "page_path": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
-      "page_title": "Remotion Agent Skillsの本当の強みは「AIが動画の中身を理解できる」こと",
-      "country": "Japan",
-      "session_source": "google",
-      "page_referrer": "https://www.google.com/",
-      "landing_page": "(not set)",
-      "device_category": "desktop",
-      "browser": "Chrome",
-      "active_users": 1,
+      "active_users": 2,
       "sessions": 2,
-      "page_views": 0,
-      "avg_session_duration": 0.0
+      "page_views": 2,
+      "avg_session_duration": 12.175895
     },
     {
-      "date": "20261128",
-      "page_path": "/tenormusica/articles/swe-bench-pro-coding-ai-benchmark",
-      "page_title": "SWE-Bench Pro登場: AIコーディングエージェントの限界が露呈",
+      "date": "20261228",
+      "page_path": "/tenormusica/articles/karpathy-llms-fear-exceptions",
+      "page_title": "Karpathy指摘: LLMが書くコードは防御的すぎる",
       "country": "Japan",
       "session_source": "google",
       "page_referrer": "https://www.google.com/",
-      "landing_page": "/tenormusica/articles/swe-bench-pro-coding-ai-benchmark",
-      "device_category": "mobile",
-      "browser": "Safari",
-      "active_users": 1,
-      "sessions": 1,
-      "page_views": 1,
-      "avg_session_duration": 87.736684
+      "landing_page": "/tenormusica/articles/karpathy-llms-fear-exceptions",
+      "device_category": "desktop",
+      "browser": "Chrome",
+      "active_users": 2,
+      "sessions": 2,
+      "page_views": 2,
+      "avg_session_duration": 84.342847
     },
     {
       "date": "20261129",
@@ -11148,6 +11073,36 @@
       "date": "20261228",
       "page_path": "/",
       "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
+      "country": "(not set)",
+      "session_source": "(direct)",
+      "page_referrer": "",
+      "landing_page": "/",
+      "device_category": "desktop",
+      "browser": "Chrome",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261228",
+      "page_path": "/",
+      "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
+      "country": "China",
+      "session_source": "hvyao.com",
+      "page_referrer": "https://www.hvyao.com/",
+      "landing_page": "/",
+      "device_category": "desktop",
+      "browser": "Safari",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261228",
+      "page_path": "/",
+      "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
       "country": "Singapore",
       "session_source": "(direct)",
       "page_referrer": "",
@@ -11161,14 +11116,59 @@
     },
     {
       "date": "20261228",
+      "page_path": "/data-report-automation",
+      "page_title": "データ集計・自動レポート | Ezlize",
+      "country": "United States",
+      "session_source": "(direct)",
+      "page_referrer": "",
+      "landing_page": "/data-report-automation",
+      "device_category": "desktop",
+      "browser": "Chrome",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261228",
       "page_path": "/tenormusica/articles/ai-app-builder-comparison-2026",
       "page_title": "AIフロントエンドツール5選徹底比較 Lovable/v0/Stitch/Figma MCP/Pencil.dev【2026】",
       "country": "Japan",
-      "session_source": "google",
-      "page_referrer": "https://www.google.com/",
+      "session_source": "(direct)",
+      "page_referrer": "",
       "landing_page": "/tenormusica/articles/ai-app-builder-comparison-2026",
       "device_category": "desktop",
       "browser": "Chrome",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261228",
+      "page_path": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
+      "page_title": "AnthropicがAI SREの限界を公式認定。「相関関係を因果関係と誤認し続ける」",
+      "country": "Japan",
+      "session_source": "b.hatena.ne.jp",
+      "page_referrer": "https://b.hatena.ne.jp/",
+      "landing_page": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
+      "device_category": "desktop",
+      "browser": "Chrome",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261228",
+      "page_path": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
+      "page_title": "AnthropicがAI SREの限界を公式認定。「相関関係を因果関係と誤認し続ける」",
+      "country": "Japan",
+      "session_source": "teams.public.onecdn.static.microsoft",
+      "page_referrer": "https://teams.public.onecdn.static.microsoft/",
+      "landing_page": "/tenormusica/articles/anthropic-ai-sre-limits-qcon-2026",
+      "device_category": "desktop",
+      "browser": "Edge",
       "active_users": 1,
       "sessions": 1,
       "page_views": 1,
@@ -11191,18 +11191,48 @@
     },
     {
       "date": "20261228",
-      "page_path": "/tenormusica/articles/karpathy-llms-fear-exceptions",
-      "page_title": "Karpathy指摘: LLMが書くコードは防御的すぎる",
+      "page_path": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
+      "page_title": "Remotion Agent Skillsの本当の強みは「AIが動画の中身を理解できる」こと",
       "country": "Japan",
       "session_source": "google",
       "page_referrer": "https://www.google.com/",
-      "landing_page": "/tenormusica/articles/karpathy-llms-fear-exceptions",
+      "landing_page": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
       "device_category": "desktop",
       "browser": "Chrome",
       "active_users": 1,
       "sessions": 1,
       "page_views": 1,
-      "avg_session_duration": 101.15821
+      "avg_session_duration": 8.912476
+    },
+    {
+      "date": "20261228",
+      "page_path": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
+      "page_title": "Remotion Agent Skillsの本当の強みは「AIが動画の中身を理解できる」こと",
+      "country": "Japan",
+      "session_source": "google",
+      "page_referrer": "https://www.google.com/",
+      "landing_page": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
+      "device_category": "mobile",
+      "browser": "Safari",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 0.0
+    },
+    {
+      "date": "20261229",
+      "page_path": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
+      "page_title": "Remotion Agent Skillsの本当の強みは「AIが動画の中身を理解できる」こと",
+      "country": "Japan",
+      "session_source": "google",
+      "page_referrer": "https://www.google.com/",
+      "landing_page": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
+      "device_category": "desktop",
+      "browser": "Chrome",
+      "active_users": 1,
+      "sessions": 1,
+      "page_views": 1,
+      "avg_session_duration": 57.45539
     },
     {
       "date": "20261201",
@@ -11802,20 +11832,11 @@
     {
       "page_path": "/",
       "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
-      "users": 67,
-      "sessions": 68,
-      "page_views": 69,
-      "avg_time_seconds": 144.78,
-      "avg_time_formatted": "2m 24s"
-    },
-    {
-      "page_path": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
-      "page_title": "Remotion Agent Skillsの本当の強みは「AIが動画の中身を理解できる」こと",
-      "users": 75,
-      "sessions": 87,
-      "page_views": 83,
-      "avg_time_seconds": 129.44,
-      "avg_time_formatted": "2m 9s"
+      "users": 69,
+      "sessions": 70,
+      "page_views": 71,
+      "avg_time_seconds": 140.64,
+      "avg_time_formatted": "2m 20s"
     },
     {
       "page_path": "/tenormusica/articles/ai-screen-capture-tools-2025",
@@ -11834,6 +11855,15 @@
       "page_views": 14,
       "avg_time_seconds": 125.04,
       "avg_time_formatted": "2m 5s"
+    },
+    {
+      "page_path": "/tenormusica/articles/remotion-agent-skills-video-ai-2026",
+      "page_title": "Remotion Agent Skillsの本当の強みは「AIが動画の中身を理解できる」こと",
+      "users": 75,
+      "sessions": 85,
+      "page_views": 82,
+      "avg_time_seconds": 114.75,
+      "avg_time_formatted": "1m 54s"
     },
     {
       "page_path": "/tenormusica/articles/claude-skill-creator-evals-2026",
@@ -11890,31 +11920,22 @@
       "avg_time_formatted": "1m 12s"
     },
     {
-      "page_path": "/tenormusica/articles/swe-bench-pro-coding-ai-benchmark",
-      "page_title": "SWE-Bench Pro登場: AIコーディングエージェントの限界が露呈",
-      "users": 5,
-      "sessions": 5,
-      "page_views": 5,
-      "avg_time_seconds": 72.29,
-      "avg_time_formatted": "1m 12s"
-    },
-    {
       "page_path": "/tenormusica/articles/ai-app-builder-comparison-2026",
       "page_title": "AIフロントエンドツール5選徹底比較 Lovable/v0/Stitch/Figma MCP/Pencil.dev【2026】",
-      "users": 34,
-      "sessions": 37,
-      "page_views": 36,
-      "avg_time_seconds": 71.91,
-      "avg_time_formatted": "1m 11s"
+      "users": 36,
+      "sessions": 39,
+      "page_views": 38,
+      "avg_time_seconds": 68.85,
+      "avg_time_formatted": "1m 8s"
     },
     {
-      "page_path": "/tenormusica/articles/codex-vs-claude-code-review-advantages-2026",
-      "page_title": "Codex vs Claude Code：コードレビューでCodexが選ばれる4つの理由",
-      "users": 39,
-      "sessions": 55,
-      "page_views": 50,
-      "avg_time_seconds": 65.66,
-      "avg_time_formatted": "1m 5s"
+      "page_path": "/tenormusica/articles/swe-bench-pro-coding-ai-benchmark",
+      "page_title": "SWE-Bench Pro登場: AIコーディングエージェントの限界が露呈",
+      "users": 4,
+      "sessions": 4,
+      "page_views": 4,
+      "avg_time_seconds": 68.43,
+      "avg_time_formatted": "1m 8s"
     },
     {
       "page_path": "/tenormusica/articles/claude-code-headless-subscription-discovery-2025",
@@ -11923,6 +11944,15 @@
       "sessions": 49,
       "page_views": 42,
       "avg_time_seconds": 63.52,
+      "avg_time_formatted": "1m 3s"
+    },
+    {
+      "page_path": "/tenormusica/articles/codex-vs-claude-code-review-advantages-2026",
+      "page_title": "Codex vs Claude Code：コードレビューでCodexが選ばれる4つの理由",
+      "users": 38,
+      "sessions": 54,
+      "page_views": 48,
+      "avg_time_seconds": 63.5,
       "avg_time_formatted": "1m 3s"
     },
     {
@@ -11948,17 +11978,17 @@
     "devices": [
       {
         "device": "desktop",
-        "users": 729,
-        "sessions": 782,
-        "page_views": 750,
-        "percentage": 90.4
+        "users": 732,
+        "sessions": 783,
+        "page_views": 753,
+        "percentage": 90.6
       },
       {
         "device": "mobile",
-        "users": 76,
-        "sessions": 83,
-        "page_views": 85,
-        "percentage": 9.4
+        "users": 75,
+        "sessions": 82,
+        "page_views": 83,
+        "percentage": 9.3
       },
       {
         "device": "tablet",
@@ -11971,31 +12001,31 @@
     "browsers": [
       {
         "browser": "Chrome",
-        "users": 643,
-        "sessions": 680,
+        "users": 644,
+        "sessions": 679,
         "page_views": 661,
-        "percentage": 79.8
+        "percentage": 79.7
       },
       {
         "browser": "Edge",
-        "users": 77,
-        "sessions": 95,
-        "page_views": 85,
-        "percentage": 9.6
+        "users": 78,
+        "sessions": 96,
+        "page_views": 86,
+        "percentage": 9.7
       },
       {
         "browser": "Safari",
-        "users": 54,
-        "sessions": 59,
-        "page_views": 59,
-        "percentage": 6.7
+        "users": 55,
+        "sessions": 60,
+        "page_views": 60,
+        "percentage": 6.8
       },
       {
         "browser": "Firefox",
-        "users": 16,
-        "sessions": 16,
-        "page_views": 15,
-        "percentage": 2.0
+        "users": 15,
+        "sessions": 15,
+        "page_views": 14,
+        "percentage": 1.9
       },
       {
         "browser": "(not set)",
@@ -12023,23 +12053,32 @@
   "site_comparison_daily": {
     "summary": {
       "c2c_total_page_views": 2,
-      "b2b_total_page_views": 381,
+      "b2b_total_page_views": 384,
       "c2c_total_sessions": 2,
-      "b2b_total_sessions": 380,
+      "b2b_total_sessions": 383,
       "c2c_total_users": 2,
-      "b2b_total_users": 379,
+      "b2b_total_users": 382,
       "days_with_c2c_traffic": 2,
       "days_with_b2b_traffic": 29
     },
     "daily": [
       {
+        "date": "2026-12-29",
+        "c2c_page_views": 0,
+        "c2c_sessions": 0,
+        "c2c_users": 0,
+        "b2b_page_views": 0,
+        "b2b_sessions": 0,
+        "b2b_users": 0
+      },
+      {
         "date": "2026-12-28",
         "c2c_page_views": 0,
         "c2c_sessions": 0,
         "c2c_users": 0,
-        "b2b_page_views": 1,
-        "b2b_sessions": 1,
-        "b2b_users": 1
+        "b2b_page_views": 4,
+        "b2b_sessions": 4,
+        "b2b_users": 4
       },
       {
         "date": "2026-12-27",
@@ -12301,15 +12340,6 @@
         "b2b_page_views": 2,
         "b2b_sessions": 2,
         "b2b_users": 2
-      },
-      {
-        "date": "2026-11-28",
-        "c2c_page_views": 0,
-        "c2c_sessions": 0,
-        "c2c_users": 0,
-        "b2b_page_views": 0,
-        "b2b_sessions": 0,
-        "b2b_users": 0
       }
     ]
   },
@@ -12340,15 +12370,15 @@
   },
   "traffic_attribution": {
     "summary": {
-      "total_active_users": 375,
-      "total_sessions": 376,
-      "total_page_views": 381,
+      "total_active_users": 378,
+      "total_sessions": 379,
+      "total_page_views": 384,
       "source_medium": [
         {
           "source_medium": "(direct) / (none)",
-          "active_users": 334,
-          "sessions": 334,
-          "page_views": 334
+          "active_users": 336,
+          "sessions": 336,
+          "page_views": 336
         },
         {
           "source_medium": "google / organic",
@@ -12379,14 +12409,20 @@
           "active_users": 1,
           "sessions": 1,
           "page_views": 2
+        },
+        {
+          "source_medium": "hvyao.com / referral",
+          "active_users": 1,
+          "sessions": 1,
+          "page_views": 1
         }
       ],
       "campaigns": [
         {
           "campaign": "(direct)",
-          "active_users": 334,
-          "sessions": 334,
-          "page_views": 334
+          "active_users": 336,
+          "sessions": 336,
+          "page_views": 336
         },
         {
           "campaign": "(organic)",
@@ -12396,9 +12432,9 @@
         },
         {
           "campaign": "(referral)",
-          "active_users": 2,
-          "sessions": 2,
-          "page_views": 3
+          "active_users": 3,
+          "sessions": 3,
+          "page_views": 4
         },
         {
           "campaign": "b2b_portfolio_202605",
@@ -12410,9 +12446,9 @@
       "referrers": [
         {
           "referrer": "(empty)",
-          "active_users": 337,
-          "sessions": 337,
-          "page_views": 337
+          "active_users": 339,
+          "sessions": 339,
+          "page_views": 339
         },
         {
           "referrer": "https://www.google.com/",
@@ -12467,6 +12503,12 @@
           "active_users": 1,
           "sessions": 1,
           "page_views": 2
+        },
+        {
+          "referrer": "https://www.hvyao.com/",
+          "active_users": 1,
+          "sessions": 1,
+          "page_views": 1
         }
       ]
     },
@@ -12479,7 +12521,35 @@
         "session_source": "(direct)",
         "session_medium": "(none)",
         "session_campaign": "(direct)",
-        "session_content": "",
+        "session_content": "(not set)",
+        "page_referrer": "",
+        "active_users": 2,
+        "sessions": 2,
+        "page_views": 2
+      },
+      {
+        "date": "2026-12-28",
+        "landing_page": "/",
+        "page_path": "/",
+        "page_title": "業務自動化・問い合わせ整理・Web開発 | Ezlize / 幸田 晃典",
+        "session_source": "hvyao.com",
+        "session_medium": "referral",
+        "session_campaign": "(referral)",
+        "session_content": "(not set)",
+        "page_referrer": "https://www.hvyao.com/",
+        "active_users": 1,
+        "sessions": 1,
+        "page_views": 1
+      },
+      {
+        "date": "2026-12-28",
+        "landing_page": "/data-report-automation",
+        "page_path": "/data-report-automation",
+        "page_title": "データ集計・自動レポート | Ezlize",
+        "session_source": "(direct)",
+        "session_medium": "(none)",
+        "session_campaign": "(direct)",
+        "session_content": "(not set)",
         "page_referrer": "",
         "active_users": 1,
         "sessions": 1,
